@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☕ Coffee Paradise ULTRA PREMIUM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>☕ Coffee Paradise</h1>
+    <div class="search-cart">
+      <input type="text" id="search" placeholder="Search products...">
+      <select id="category-filter">
+        <option value="all">All</option>
+        <option value="coffee">Coffee</option>
+        <option value="dessert">Dessert</option>
+        <option value="tea">Tea</option>
+      </select>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Slider -->
+  <section class="slider">
+    <div class="slides">
+      <img src="rasm/cofe/4.jpg" class="slide active" alt="Cappuccino">
+      <img src="rasm/disert/4.jpg" class="slide" alt="Cheesecake">
+      <img src="rasm/tea/4.jpg" class="slide" alt="Darjeeling Tea">
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="product-list">
+    <!-- JS orqali chiqariladi -->
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <h2>Your Cart</h2>
+    <button id="close-cart">❌</button>
+    <div id="cart-items"></div>
+    <h3>Total: $<span id="cart-total">0.00</span></h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
